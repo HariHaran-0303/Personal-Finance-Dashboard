@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+nav{
+  padding: 10px;
+  background-color: rgb(197, 180, 180);
+  text-align: center;
+  margin-bottom: 5px;
+  color: white;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.item-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.item-type {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.item-amount {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.item-delete {
+  background: red;
+  border: none;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+.income {
+  color: green;
+}
+
+.expense {
+  color: red;
+}
+
+.card{
+  background-color: blue;
+}
